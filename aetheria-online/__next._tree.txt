@@ -1,5 +1,5 @@
-:HL["/_next/static/css/2e401f086fa9696c.css","style"]
+:HL["/_next/static/css/56117d071a6ad46e.css","style"]
 :HL["/_next/static/css/201b43240b4890cf.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"aetheria-online","h":96,"c":"$Q2"}]]
-0:{"b":"2GXeiuI6XUphIwLesi0C9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"7A1nnPTfT6FiYZJREqxW3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
