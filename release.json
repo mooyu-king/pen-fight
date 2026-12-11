@@ -1,10 +1,10 @@
 {
   "game": "Pen Fight: Desk Legends",
   "version": "0.1.0",
-  "buildId": "2026-12-11T02-39-36-937Z-a029a9781c7e",
-  "builtAt": "2026-12-11T02:39:36.937Z",
+  "buildId": "2026-12-11T02-51-00-030Z-f624b37354fa",
+  "builtAt": "2026-12-11T02:51:00.030Z",
   "officialSite": "https://penfight.org",
-  "manifestSha256": "a029a9781c7ee0ed2b95e77f360a685e503683efc06563b656b4027ea0b6fe27",
+  "manifestSha256": "f624b37354fa91e53539d6ca967a25e166fdafe36599d832d95cf4b72cf3a369",
   "logoSha256": "b78fc23bef90e3664d54a66335dc2bf5f0ca01f058e18eca1461758ae4d693ff",
   "copyright": "Original content: penfight.org contributors. Third-party rights and licenses retained."
 }
