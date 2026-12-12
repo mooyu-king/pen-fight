@@ -1,5 +1,5 @@
-const CACHE_NAME = "pen-fight-shell-v3-desktop-beta";
-const CORE_ASSETS = ["/", "/manifest.webmanifest", "/pen-fight-logo.webp", "/pwa-icon-192.png", "/pwa-icon-512.png"];
+const CACHE_NAME = "pen-fight-shell-v3-desktop-beta-footer-41df5a5680";
+const CORE_ASSETS = ["/footer-games-scroll-41df5a5680.css","/footer-games-scroll-41df5a5680.js","/", "/manifest.webmanifest", "/pen-fight-logo.webp", "/pwa-icon-192.png", "/pwa-icon-512.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
