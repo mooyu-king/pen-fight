@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.penfight.app.preview",
+      "sha256_cert_fingerprints": [
+        "4D:FF:71:51:1C:B7:DF:57:91:73:2F:B2:F4:1D:59:61:F2:B5:E7:C3:1C:12:3E:86:09:C5:C3:2E:D9:82:4E:60"
+      ]
+    }
+  }
+]
